@@ -1,0 +1,9 @@
+{
+  "name": "HD Cover",
+  "description": "Makes the now-playing cover art sharp in themes that enlarge it (like StarryNight's spinning disc) by loading the 640 px image.",
+  "preview": "preview.png",
+  "main": "hd-cover.js",
+  "readme": "README.md",
+  "authors": [{ "name": "dd-ttt", "url": "https://github.com/dd-ttt" }],
+  "tags": ["cover", "hd", "starrynight"]
+}
