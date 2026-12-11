@@ -6,6 +6,8 @@ A tiny [Spicetify](https://spicetify.app) extension that makes the **now-playing
 
 Spotify loads the now-playing cover in the bottom bar at **64 px**. Some themes (for example [StarryNight](https://github.com/spicetify/spicetify-themes/tree/master/StarryNight)) stretch that image to 220 px or more, so it looks blurry and pixelated.
 
+this is fucking annoying but i made a solution
+
 `hd-cover.js` asks Spotify for the large cover of the current track (`image_xlarge_url`, 640 px) and swaps it in. It works with any theme, and it doesn't modify the theme itself.
 
 ## Install (Windows)
